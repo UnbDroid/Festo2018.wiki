@@ -1,5 +1,4 @@
 * 1. Preparação
-***
 
 Usamos como base o documento fornecido pela LAROC no treinamento dado na FESTO em agosto de 2018
 
@@ -10,8 +9,6 @@ Usamos como base o documento fornecido pela LAROC no treinamento dado na FESTO e
 * 2. Usando VRep
 
 * 3. Conectando com Robotino
-
-***
 
 [[https://github.com/UnbDroid/Festo2018/wiki/Acessando-o-terminal-do-Robotino][Acessando o terminal do Robotino]]
 
