@@ -1,0 +1,26 @@
+* 1. Preparação
+***
+Usamos como base o documento fornecido pela LAROC no treinamento dado na FESTO em agosto de 2018
+
+[[https://github.com/UnbDroid/Festo2018/wiki/Instalando-ROS-e-V-Rep][Instalando ROS e V_Rep]]
+
+[[https://github.com/UnbDroid/Festo2018/wiki/Instala%C3%A7%C3%A3o-da-API2-no-Robotino][Instalação da API2 no Robotino]]
+
+* 2. Usando VRep
+
+* 3. Conectando com Robotino
+
+***
+
+[[https://github.com/UnbDroid/Festo2018/wiki/Acessando-o-terminal-do-Robotino][Acessando o terminal do Robotino]]
+
+
+[[https://github.com/UnbDroid/Festo2018/wiki/Comunicando-com-o-Robotino][Comunicando com o Robotino]]
+
+* 4. Programando o Robotino
+
+*** Referência
+
+  + Movimentação: [[http://wiki.ros.org/geometry_msgs]]
+  + Sensores: [[http://wiki.ros.org/sensor_msgs]]
+  + Geral: [[http://wiki.ros.org/common_msgs?distro=kinetic]]
