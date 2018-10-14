@@ -8,6 +8,8 @@ Usamos como base o documento fornecido pela LAROC no treinamento dado na FESTO e
 
 * 2. Usando VRep
 
+[[https://github.com/UnbDroid/Festo2018/wiki/Problemas-com-VRep][Problemas com VRep]]
+
 * 3. Conectando com Robotino
 
 [[https://github.com/UnbDroid/Festo2018/wiki/Acessando-o-terminal-do-Robotino][Acessando o terminal do Robotino]]
@@ -16,6 +18,7 @@ Usamos como base o documento fornecido pela LAROC no treinamento dado na FESTO e
 [[https://github.com/UnbDroid/Festo2018/wiki/Comunicando-com-o-Robotino][Comunicando com o Robotino]]
 
 * 4. Programando o Robotino
+
 
 *** Referência
 
