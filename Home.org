@@ -19,6 +19,7 @@ Usamos como base o documento fornecido pela LAROC no treinamento dado na FESTO e
 
 * 4. Programando o Robotino
 
+[[https://github.com/UnbDroid/Festo2018/wiki/Navega%C3%A7%C3%A3o][Navegação]]
 
 *** Referência
 
