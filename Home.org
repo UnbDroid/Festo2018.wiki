@@ -18,6 +18,7 @@ Usamos como base o documento fornecido pela LAROC no treinamento dado na FESTO e
 [[https://github.com/UnbDroid/Festo2018/wiki/Comunicando-com-o-Robotino][Comunicando com o Robotino]]
 
 * 4. Programando o Robotino
+[[https://github.com/UnbDroid/Festo2018/wiki/Mapeamento][Mapeamento]]
 
 [[https://github.com/UnbDroid/Festo2018/wiki/Navega%C3%A7%C3%A3o][Navegação]]
 
