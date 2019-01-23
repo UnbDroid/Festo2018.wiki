@@ -122,7 +122,7 @@ source setup.bash
 8. Por fim, copie a biblioteca na pasta do V-REP (caso seja necessário, sobrescreva o arquivo, veja imagem). A saída no terminal deve ser semelhante à figura:
 ```
 cp -iv --remove-destination lib/libv_repExtRosInterface.so \
-~/path/to/vrep/V-REP_PRO_EDU_V3_5_0_Linux
+~/vrep/V-REP_PRO_EDU_V3_5_0_Linux
 ```
 ![](https://github.com/UnbDroid/Festo2018/blob/master/ArquivosWiki/saida_fig8.png)
 
